@@ -167,7 +167,8 @@
       setTimeout(() => ScrollTrigger?.refresh?.(), 1000);
     };
     tab.addEventListener('click', open);
-    item.addEventListener('click', e => { if (!item.classList.contains('is-open')) open(); });
+    item.addEventListener('click', () => { if (!item.classList.contains('is-open')) open(); });
+    if (fine) item.addEventListener('pointerenter', () => { if (!item.classList.contains('is-open')) open(); });
   });
   document.querySelectorAll('[data-compare]').forEach(cmp => {
     const input = cmp.querySelector('input');
