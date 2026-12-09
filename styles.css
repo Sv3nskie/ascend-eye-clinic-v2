@@ -114,12 +114,12 @@ html.no-pin .hero-pin{height:auto}html.no-pin .hero{position:relative;min-height
 .care__item p{font-size:1.1875rem;line-height:1.5}
 
 /* ===== doctor ===== */
-.doctor{position:relative;display:grid;align-items:center;overflow:hidden;padding:11.875rem 0 0;color:#fff;isolation:isolate}
-.doctor__bg{position:absolute;inset:-12% 0;z-index:-2;background:url(assets/doctor-bg.webp) center/cover;will-change:transform}
-.doctor__tint{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,46,78,.88) 0%,rgba(10,46,78,.78) 45%,rgba(10,46,78,.86) 100%)}
-.doctor__grid{display:grid;grid-template-columns:1fr 1.25fr;gap:3.75rem;align-items:end}
-.doctor__photo{align-self:end;margin-bottom:-90px;margin-top:-40px;width:min(33.75rem,100%);justify-self:center;will-change:transform;filter:drop-shadow(0 1.875rem 3.125rem rgba(0,0,0,.45))}
-.doctor__copy{align-self:start;padding:0 0 4.375rem}
+.doctor{position:relative;display:grid;align-items:center;overflow:hidden;min-height:48rem;padding:11rem 0 5rem;color:#fff;isolation:isolate}
+.doctor__bg{position:absolute;inset:0;z-index:-2;background:var(--navy)}
+.doctor__bg img{width:62%;height:100%;object-fit:cover;object-position:50% 18%}
+.doctor__tint{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,46,78,.25) 0%,rgba(10,46,78,.35) 30%,rgba(10,46,78,.92) 56%,var(--navy) 64%),linear-gradient(180deg,rgba(10,46,78,.55) 0%,rgba(10,46,78,0) 35%)}
+.doctor__grid{display:grid;grid-template-columns:1fr 1.15fr;gap:3.75rem;align-items:center}
+.doctor__copy{align-self:center}
 .doctor__copy .h2{margin-bottom:1.75rem}
 .doctor__name{font-size:1.875rem;font-weight:500;margin-bottom:2px}
 .doctor__role{font-size:1.25rem;font-weight:500;color:var(--amber-l);margin-bottom:1.125rem}
@@ -281,8 +281,7 @@ body.modal-open{overflow:hidden}
   .care{position:relative;height:auto;margin-top:-70px}.care__card{transform:none!important}
   .doctor{padding-top:4.375rem}
   .care__card{grid-template-columns:1fr}.care__item+.care__item::before{left:1.875rem;right:1.875rem;top:0;bottom:auto;width:auto;height:1px}
-  .doctor__grid{grid-template-columns:1fr;gap:2.5rem}.doctor__photo{width:18.75rem;margin-bottom:-40px}
-  .vision__head,.treat__head{grid-template-columns:1fr;gap:1.25rem}
+  .doctor__grid{grid-template-columns:1fr;gap:2.5rem}  .vision__head,.treat__head{grid-template-columns:1fr;gap:1.25rem}
   .acc{flex-direction:column;height:auto}.acc__item{min-height:4.75rem}.acc__item+.acc__item{box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}.acc__item.is-open{min-height:26.25rem}
   .acc__item:not(.is-open) .acc__title{transform:none}
   .acc__item:not(.is-open) .acc__tab{justify-content:center}
