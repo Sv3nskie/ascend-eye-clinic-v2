@@ -117,7 +117,7 @@ html.no-pin .hero-pin{height:auto}html.no-pin .hero{position:relative;min-height
 .doctor{position:relative;display:grid;align-items:center;overflow:hidden;min-height:50rem;padding:11rem 0 5rem;color:#fff;isolation:isolate}
 .doctor__bg{position:absolute;inset:0;z-index:-2;background:var(--navy)}
 .doctor__bg img{position:absolute;left:0;top:3.5rem;width:100%;height:auto;min-height:100%;object-fit:cover;object-position:0% 0%}
-.doctor__tint{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,46,78,.18) 0%,rgba(10,46,78,.28) 32%,rgba(10,46,78,.95) 56%,var(--navy) 66%),linear-gradient(180deg,rgba(10,46,78,.5) 0%,rgba(10,46,78,0) 30%)}
+.doctor__tint{position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(10,46,78,.18) 0%,rgba(10,46,78,.28) 32%,rgba(10,46,78,.8) 56%,rgba(10,46,78,.86) 66%,rgba(10,46,78,.86) 100%),linear-gradient(180deg,rgba(10,46,78,.5) 0%,rgba(10,46,78,0) 30%)}
 .doctor__grid{display:grid;grid-template-columns:1fr 1.15fr;gap:3.75rem;align-items:center}
 .doctor__copy{align-self:center}
 .doctor__copy .h2{margin-bottom:1.75rem}
