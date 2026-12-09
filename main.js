@@ -164,7 +164,11 @@
   acc.querySelectorAll('.acc__item').forEach(item => {
     const tab = item.querySelector('.acc__tab');
     const open = () => {
-      acc.querySelectorAll('.acc__item').forEach(i => { i.classList.toggle('is-open', i === item); i.querySelector('.acc__tab').setAttribute('aria-expanded', i === item); });
+      acc.querySelectorAll('.acc__item').forEach(i => {
+        const wasOpen = i.classList.contains('is-open');
+        i.classList.toggle('is-open', i === item); i.querySelector('.acc__tab').setAttribute('aria-expanded', i === item);
+        if (wasOpen && i !== item) { const inp = i.querySelector('[data-compare] input'); if (inp) { inp.value = 50; inp.closest('[data-compare]').style.setProperty('--p', '50%'); } }
+      });
       setTimeout(() => ScrollTrigger?.refresh?.(), 1000);
     };
     tab.addEventListener('click', open);
