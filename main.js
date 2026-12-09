@@ -172,6 +172,7 @@
     let hoverT;
     if (fine) { item.addEventListener('pointerenter', () => { hoverT = setTimeout(() => { if (!item.classList.contains('is-open')) open(); }, 180); }); item.addEventListener('pointerleave', () => clearTimeout(hoverT)); }
   });
+  if (location.search.includes('floaters')) acc.querySelector('[data-key="floaters"] .acc__tab')?.click();
   document.querySelectorAll('[data-compare]').forEach(cmp => {
     const input = cmp.querySelector('input');
     const set = v => cmp.style.setProperty('--p', v + '%');
