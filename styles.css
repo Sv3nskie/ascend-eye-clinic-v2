@@ -151,11 +151,15 @@ html.no-pin .hero-pin{height:auto}html.no-pin .hero{position:relative;min-height
 .acc__item.is-open{flex:4.2;cursor:default}
 .acc__media{position:absolute;inset:0;opacity:1}
 .acc__item:not(.is-open) .compare__over{clip-path:none}.acc__item:not(.is-open) .compare__handle,.acc__item:not(.is-open) .compare__tag,.acc__item:not(.is-open) .compare input{display:none}
-.acc__tab{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:1.625rem 1.375rem;text-align:left;color:#fff;background:linear-gradient(180deg,transparent 40%,rgba(10,46,78,.9));transition:background 1.2s var(--ease)}
+.acc__tab{position:absolute;inset:0;z-index:2;isolation:isolate;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;padding:1.625rem 1.375rem;text-align:left;color:#fff;background:linear-gradient(180deg,transparent 55%,rgba(10,46,78,.85))}
+.acc__tab::before,.acc__tab::after{content:"";position:absolute;inset:0;z-index:-1;transition:opacity .5s ease-out;pointer-events:none}
+.acc__tab::before{background:linear-gradient(180deg,rgba(10,46,78,.55),rgba(10,46,78,.9));opacity:0}
+.acc__tab::after{background:linear-gradient(180deg,rgba(14,124,134,.5),rgba(10,46,78,.9));opacity:0}
+.acc__item:not(.is-open) .acc__tab::before{opacity:1}
+.acc__item:not(.is-open):hover .acc__tab::after{opacity:1}
+.acc__item:not(.is-open):hover .acc__tab::before{opacity:0}
 .acc__item+.acc__item{box-shadow:inset 1px 0 0 rgba(255,255,255,.12)}
-.acc__item:not(.is-open) .acc__tab{background:linear-gradient(180deg,rgba(10,46,78,.55),rgba(10,46,78,.9))}
-.acc__item:not(.is-open):hover .acc__tab{background:linear-gradient(180deg,rgba(14,124,134,.5),rgba(10,46,78,.9))}
-.acc__item.is-open .acc__tab{pointer-events:none;background:linear-gradient(180deg,transparent 55%,rgba(10,46,78,.85))}
+.acc__item.is-open .acc__tab{pointer-events:none}
 .acc__title{font-size:1.375rem;font-weight:500;line-height:1.2;white-space:nowrap;flex:none;width:max-content;transform-origin:left top;transition:transform .5s ease-out}
 .acc__item:not(.is-open) .acc__title{transform:rotate(-90deg) translateX(-100%);margin-bottom:auto}
 .acc__item:not(.is-open) .acc__tab{justify-content:flex-start}
