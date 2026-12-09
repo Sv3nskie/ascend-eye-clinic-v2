@@ -3,7 +3,8 @@
   const isStatic = location.search.includes('static');
   if (isStatic) document.documentElement.classList.add('static');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches || isStatic;
-  if (reduce || typeof gsap === 'undefined') document.documentElement.classList.add('no-pin');
+  const noPin = reduce || typeof gsap === 'undefined' || innerWidth <= 1024;
+  if (noPin) document.documentElement.classList.add('no-pin');
   const fine = matchMedia('(hover:hover) and (pointer:fine)').matches;
   const hasGsap = typeof gsap !== 'undefined' && typeof ScrollTrigger !== 'undefined';
   if (hasGsap) gsap.registerPlugin(ScrollTrigger);
@@ -95,9 +96,9 @@
   if (hasGsap && !reduce) {
     // hero: video zooms + content drifts up and fades
     // pinned hero: first screen of scroll slides the care card up into view, page itself stays
-    gsap.fromTo('.care', { y: () => innerHeight }, { y: 0, ease: 'none', immediateRender: true, scrollTrigger: { trigger: '.hero-pin', start: 'top top', end: '+=100%', scrub: true, invalidateOnRefresh: true } });
+    if (!noPin) gsap.fromTo('.care', { y: () => innerHeight }, { y: 0, ease: 'none', immediateRender: true, scrollTrigger: { trigger: '.hero-pin', start: 'top top', end: '+=100%', scrub: true, invalidateOnRefresh: true } });
     gsap.to('.hero__video', { scale: 1.15, ease: 'none', scrollTrigger: { trigger: '.hero-pin', start: 'top top', end: 'bottom top', scrub: true } });
-    gsap.to('.hero__content', { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.hero-pin', start: 'top top', end: '+=100%', scrub: true } });
+    if (!noPin) gsap.to('.hero__content', { yPercent: -10, ease: 'none', scrollTrigger: { trigger: '.hero-pin', start: 'top top', end: '+=100%', scrub: true } });
     gsap.to('.hero__scroll', { opacity: 0, scrollTrigger: { trigger: '.hero-pin', start: 'top top', end: '+=15%', scrub: true } });
     // generic parallax layers
     document.querySelectorAll('[data-parallax]').forEach(el => {
@@ -204,7 +205,5 @@
   const vid = document.querySelector('.hero__video');
   if (vid && !reduce) new IntersectionObserver(([en]) => en.isIntersecting ? vid.play().catch(() => {}) : vid.pause()).observe(vid);
 
-  const careH = () => { const c = document.querySelector('.care__card'); document.documentElement.style.setProperty('--care-h', (innerWidth <= 1024 ? c.offsetHeight * 0.7 + 40 : 0) + 'px'); };
-  careH(); addEventListener('resize', careH);
   addEventListener('load', () => ScrollTrigger?.refresh?.());
 })();
