@@ -168,7 +168,8 @@
     };
     tab.addEventListener('click', open);
     item.addEventListener('click', () => { if (!item.classList.contains('is-open')) open(); });
-    if (fine) item.addEventListener('pointerenter', () => { if (!item.classList.contains('is-open')) open(); });
+    let hoverT;
+    if (fine) { item.addEventListener('pointerenter', () => { hoverT = setTimeout(() => { if (!item.classList.contains('is-open')) open(); }, 180); }); item.addEventListener('pointerleave', () => clearTimeout(hoverT)); }
   });
   document.querySelectorAll('[data-compare]').forEach(cmp => {
     const input = cmp.querySelector('input');
