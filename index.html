@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ascend Eye Clinic · Specialist eye care, personal to you</title>
+<meta name="description" content="Ascend Eye Clinic, Singapore. Cataract, glaucoma, dry eye and vision correction care with Dr Errol Chan. Personalised eye care for the life you want to see.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Hind+Guntur:wght@400;500&family=Jost:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span></span></div>
+<div class="cursor" aria-hidden="true"><div class="cursor__ring"></div><div class="cursor__dot"></div></div>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="header">
+  <div class="wrap header__in">
+    <a href="#top" class="header__logo" aria-label="Ascend Eye Clinic">
+      <img class="logo logo--light" src="assets/logo.webp" alt="Ascend Eye Clinic" width="150" height="53">
+      <img class="logo logo--dark" src="assets/logo-deep.webp" alt="" width="150" height="53">
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#doctor">Our doctor</a>
+      <a href="#conditions">Eye conditions</a>
+      <a href="#treatments">Treatments</a>
+      <a href="#insurance">Patient guide</a>
+    </nav>
+    <button class="btn btn--amber btn--sm" data-book data-magnetic>Book an appointment</button>
+    <button class="burger" aria-label="Menu" aria-expanded="false" data-burger><span></span><span></span></button>
+  </div>
+</header>
+
+<div class="mobile-nav" data-mobile-nav>
+  <a href="#doctor">Our doctor</a>
+  <a href="#conditions">Eye conditions</a>
+  <a href="#treatments">Treatments</a>
+  <a href="#insurance">Patient guide</a>
+  <button class="btn btn--amber" data-book>Book an appointment</button>
+</div>
+
+<main id="top">
+
+<!-- ============ 01 HERO ============ -->
+<div class="hero-pin">
+<section class="hero" id="hero">
+  <div class="hero__media">
+    <video class="hero__video" autoplay muted loop playsinline poster="assets/hero-still.webp" preload="metadata">
+      <source src="assets/hero-loop.mp4" type="video/mp4">
+    </video>
+    <div class="hero__shade"></div>
+  </div>
+  <div class="wrap hero__content">
+    <p class="eyebrow eyebrow--light" data-reveal>Specialist eye care. Personal to you.</p>
+    <h1 class="h1" data-split>See the moments that matter.</h1>
+    <p class="lede lede--light" data-reveal data-delay="0.35">From reading the morning paper to watching your grandchildren grow. Let’s care for the vision that connects you to life.</p>
+    <div class="hero__cta" data-reveal data-delay="0.5">
+      <button class="btn btn--amber btn--lg" data-book data-magnetic>Book an appointment</button>
+      <a href="#doctor" class="btn btn--ghost btn--lg" data-magnetic>Meet Dr Chan</a>
+    </div>
+  </div>
+  <a href="#doctor" class="hero__scroll" aria-label="Scroll down"><span></span></a>
+  <!-- 02 CARE COMMITMENTS (slides in over the pinned hero) -->
+<div class="care" id="care">
+  <div class="wrap">
+    <div class="care__card" data-stagger>
+      <article class="care__item" data-tilt>
+        <span class="num">01</span>
+        <h3>Expertise you can trust</h3>
+        <p>International fellowship training and evidence-based care for your eyes.</p>
+      </article>
+      <article class="care__item" data-tilt>
+        <span class="num">02</span>
+        <h3>Time to understand</h3>
+        <p>Clear explanations, thoughtful answers and a plan built around your needs.</p>
+      </article>
+      <article class="care__item" data-tilt>
+        <span class="num">03</span>
+        <h3>Support at every step</h3>
+        <p>From your first assessment to follow-up care and insurance guidance.</p>
+      </article>
+    </div>
+  </div>
+</div>
+</section>
+</div>
+
+<!-- ============ 03 DOCTOR ============ -->
+<section class="doctor" id="doctor">
+  <div class="doctor__bg" data-parallax="-10"></div>
+  <div class="doctor__tint"></div>
+  <div class="wrap doctor__grid">
+    <div class="doctor__photo" data-parallax="6">
+      <img src="assets/dr-chan.webp" alt="Dr Errol Chan" width="831" height="1248" loading="lazy">
+    </div>
+    <div class="doctor__copy">
+      <p class="eyebrow eyebrow--amber-light" data-reveal>Meet your eye specialist</p>
+      <h2 class="h2 h2--light" data-split>Experienced hands. A personal approach.</h2>
+      <p class="doctor__name" data-reveal>Dr Errol Chan</p>
+      <p class="doctor__role" data-reveal>Medical Director &amp; Senior Consultant Ophthalmologist</p>
+      <p class="doctor__text" data-reveal>Dr Chan takes time to understand how your vision affects your life.</p>
+      <div class="cred" data-cred data-reveal>
+        <div class="cred__row">
+          <div class="cred__list">
+            <div class="cred__list-in">
+              <button class="chip chip--cred is-on" data-cred-tab="0" style="--i:5">Moorfields</button>
+              <button class="chip chip--cred" data-cred-tab="1" style="--i:4">McGill</button>
+              <button class="chip chip--cred" data-cred-tab="2" style="--i:3">Optegra</button>
+              <button class="chip chip--cred" data-cred-tab="3" style="--i:2">NUH</button>
+              <button class="chip chip--cred" data-cred-tab="4" style="--i:1">NUS</button>
+              <button class="chip chip--cred" data-cred-tab="5" style="--i:0">SERI</button>
+            </div>
+          </div>
+          <button class="btn btn--amber" data-more-toggle data-magnetic aria-expanded="false"><span>Read more</span><span hidden>Close</span></button>
+        </div>
+        <div class="cred__panel">
+          <div class="cred__panel-in">
+            <article class="cred__item is-on"><h4>Moorfields Eye Hospital</h4><p class="cred__where">London, United Kingdom</p><p>Vitreoretinal &amp; cataract fellowship</p></article>
+            <article class="cred__item"><h4>McGill University</h4><p class="cred__where">Montréal, Canada</p><p>Vitreoretinal fellowship · Retina Foundation of Canada scholar</p></article>
+            <article class="cred__item"><h4>Optegra Eye Hospital</h4><p class="cred__where">London, United Kingdom</p><p>Laser &amp; refractive surgery</p></article>
+            <article class="cred__item"><h4>National University Hospital</h4><p class="cred__where">Singapore</p><p>Specialist training · Visiting Consultant</p></article>
+            <article class="cred__item"><h4>NUS Yong Loo Lin School of Medicine</h4><p class="cred__where">Singapore</p><p>Clinical Lecturer · Dean’s List graduate</p></article>
+            <article class="cred__item"><h4>Singapore Eye Research Institute</h4><p class="cred__where">Singapore</p><p>Adjunct Research Fellow</p></article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 04 VISION ============ -->
+<section class="vision" id="conditions">
+  <div class="wrap">
+    <div class="vision__head">
+      <h2 class="h2" data-split>Understanding your vision</h2>
+      <p class="lede" data-reveal>See how common eye conditions can change the way you see the world. An eye assessment helps you understand what is happening, and what can be done.</p>
+    </div>
+    <p class="vision__hint" data-reveal>Tap a condition, then drag the handle to compare with clear vision.</p>
+    <div class="acc" data-accordion data-reveal>
+      <article class="acc__item is-open" data-key="cataracts">
+        <button class="acc__tab" aria-expanded="true">
+          <span class="acc__title">Cataracts</span>
+          <span class="acc__sub">Cloudy, faded colours and glare</span>
+        </button>
+        <div class="acc__media">
+          <div class="compare" data-compare>
+            <img class="compare__base" src="assets/vision-base-cataracts.webp" alt="Clear vision" loading="lazy">
+            <img class="compare__over" src="assets/vision-cataracts.webp" alt="Vision with cataracts" loading="lazy">
+            <div class="compare__handle"><span></span></div>
+            <input type="range" min="0" max="100" value="62" aria-label="Compare clear vision with cataracts">
+            <span class="compare__tag compare__tag--l">Clear</span>
+            <span class="compare__tag compare__tag--r">Cataracts</span>
+          </div>
+        </div>
+      </article>
+      <article class="acc__item" data-key="glaucoma">
+        <button class="acc__tab" aria-expanded="false">
+          <span class="acc__title">Glaucoma</span>
+          <span class="acc__sub">Gradual loss of side vision</span>
+        </button>
+        <div class="acc__media">
+          <div class="compare" data-compare>
+            <img class="compare__base" src="assets/vision-base-glaucoma.webp" alt="Clear vision" loading="lazy">
+            <img class="compare__over" src="assets/vision-glaucoma.webp" alt="Vision with glaucoma" loading="lazy">
+            <div class="compare__handle"><span></span></div>
+            <input type="range" min="0" max="100" value="62" aria-label="Compare clear vision with glaucoma">
+            <span class="compare__tag compare__tag--l">Clear</span>
+            <span class="compare__tag compare__tag--r">Glaucoma</span>
+          </div>
+        </div>
+      </article>
+      <article class="acc__item" data-key="macular">
+        <button class="acc__tab" aria-expanded="false">
+          <span class="acc__title">Macular degeneration</span>
+          <span class="acc__sub">Blurred or distorted central vision</span>
+        </button>
+        <div class="acc__media">
+          <div class="compare" data-compare>
+            <img class="compare__base" src="assets/vision-base-macular.webp" alt="Clear vision" loading="lazy">
+            <img class="compare__over" src="assets/vision-macular.webp" alt="Vision with macular degeneration" loading="lazy">
+            <div class="compare__handle"><span></span></div>
+            <input type="range" min="0" max="100" value="62" aria-label="Compare clear vision with macular degeneration">
+            <span class="compare__tag compare__tag--l">Clear</span>
+            <span class="compare__tag compare__tag--r">Macular</span>
+          </div>
+        </div>
+      </article>
+      <article class="acc__item" data-key="myopia">
+        <button class="acc__tab" aria-expanded="false">
+          <span class="acc__title">Myopia</span>
+          <span class="acc__sub">Distant objects look blurred</span>
+        </button>
+        <div class="acc__media">
+          <div class="compare" data-compare>
+            <img class="compare__base" src="assets/vision-base-myopia.webp" alt="Clear vision" loading="lazy">
+            <img class="compare__over" src="assets/vision-myopia.webp" alt="Vision with myopia" loading="lazy">
+            <div class="compare__handle"><span></span></div>
+            <input type="range" min="0" max="100" value="62" aria-label="Compare clear vision with myopia">
+            <span class="compare__tag compare__tag--l">Clear</span>
+            <span class="compare__tag compare__tag--r">Myopia</span>
+          </div>
+        </div>
+      </article>
+      <article class="acc__item" data-key="floaters">
+        <button class="acc__tab" aria-expanded="false">
+          <span class="acc__title">Floaters</span>
+          <span class="acc__sub">Specks or threads drifting across your view</span>
+        </button>
+        <div class="acc__media">
+          <div class="compare" data-compare>
+            <img class="compare__base" src="assets/vision-base-floaters.webp" alt="Clear vision" loading="lazy">
+            <img class="compare__over" src="assets/vision-floaters.webp" alt="Vision with floaters" loading="lazy">
+            <div class="compare__handle"><span></span></div>
+            <input type="range" min="0" max="100" value="62" aria-label="Compare clear vision with floaters">
+            <span class="compare__tag compare__tag--l">Clear</span>
+            <span class="compare__tag compare__tag--r">Floaters</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 05 TREATMENTS ============ -->
+<section class="treat" id="treatments">
+  <div class="wrap">
+    <div class="treat__head">
+      <div>
+        <p class="eyebrow" data-reveal>Find the care you need</p>
+        <h2 class="h2" data-split>You don’t need to know what’s wrong to get help.</h2>
+      </div>
+      <p class="lede" data-reveal>Tell us what has changed. We’ll assess your eyes and explain the next steps in everyday language.</p>
+    </div>
+    <div class="treat__grid" data-stagger>
+      <a href="#contact" class="tcard" data-tilt data-cursor="Learn more">
+        <img class="tcard__bg" src="assets/card-cataract.webp" alt="" aria-hidden="true">
+        <h3>Cloudy or blurred vision</h3>
+        <p>Cataract checks and lens options for your daily life.</p>
+        <span class="link">Cataract care <i>→</i></span>
+      </a>
+      <a href="#contact" class="tcard" data-tilt data-cursor="Learn more">
+        <img class="tcard__bg" src="assets/card-vision.webp" alt="" aria-hidden="true">
+        <h3>Want less reliance on glasses?</h3>
+        <p>Vision correction after a careful suitability check.</p>
+        <span class="link">Vision correction <i>→</i></span>
+      </a>
+      <a href="#contact" class="tcard" data-tilt data-cursor="Learn more">
+        <img class="tcard__bg" src="assets/card-dryeye.webp" alt="" aria-hidden="true">
+        <h3>Dry, gritty or tired eyes</h3>
+        <p>Find the cause of the discomfort and a plan that helps.</p>
+        <span class="link">Dry eye treatment <i>→</i></span>
+      </a>
+      <a href="#contact" class="tcard" data-tilt data-cursor="Learn more">
+        <img class="tcard__bg" src="assets/card-glaucoma.webp" alt="" aria-hidden="true">
+        <h3>Protecting your sight over time</h3>
+        <p>Ongoing care for glaucoma and retinal conditions.</p>
+        <span class="link">Glaucoma &amp; retina <i>→</i></span>
+      </a>
+    </div>
+    <div class="treat__cta" data-reveal>
+      <a href="#conditions" class="btn btn--navy" data-magnetic>View all eye conditions</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 06 EVERYDAY LIFE ============ -->
+<section class="life" id="life">
+  <div class="wrap">
+    <div class="life__head">
+      <p class="eyebrow" data-reveal>For every chapter of life</p>
+      <h2 class="h2" data-split>More of the life you love.</h2>
+      <p class="lede" data-reveal>Care for your vision, with your everyday needs in mind.</p>
+    </div>
+    <div class="life__grid" data-stagger>
+      <article class="lcard" data-cursor="Explore">
+        <div class="lcard__img"><img src="assets/everyday-reading.webp" alt="Grandmother reading with her grandchild" loading="lazy"></div>
+        <h3>Reading, working, connecting</h3>
+        <p>From a favourite book to a video call, let’s talk about changes in your near vision.</p>
+        <a href="#contact" class="link">Reading vision options <i>→</i></a>
+      </article>
+      <article class="lcard" data-cursor="Explore">
+        <div class="lcard__img"><img src="assets/everyday-active.webp" alt="Staying active outdoors" loading="lazy"></div>
+        <h3>Staying active, staying you</h3>
+        <p>Eye screening and personalised advice to support your work, walks and sport.</p>
+        <a href="#contact" class="link">Explore eye screening <i>→</i></a>
+      </article>
+      <article class="lcard" data-cursor="Explore">
+        <div class="lcard__img"><img src="assets/everyday-family.webp" alt="Three generations of a family together" loading="lazy"></div>
+        <h3>Looking after the whole family</h3>
+        <p>From children’s myopia to age-related changes, find care for every generation.</p>
+        <a href="#contact" class="link">Family eye care <i>→</i></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 07 MEDISAVE ============ -->
+<section class="medi" id="insurance">
+  <div class="medi__bg" data-parallax="-10"><img src="assets/medisave.webp" alt="" aria-hidden="true" loading="lazy"></div>
+  <div class="wrap medi__grid">
+    <div class="medi__text">
+      <p class="eyebrow" data-reveal>MediSave &amp; insurance</p>
+      <h2 class="h2" data-split>One less thing to worry about.</h2>
+      <p class="lede" data-reveal>We’ll help you understand your options, from MediSave eligibility to insurance paperwork, so you can focus on your eye care.</p>
+      <p class="body" data-reveal>Our team can assist with pre-authorisation, e-filing and claims documentation.</p>
+      <a href="#contact" class="link link--lg" data-reveal data-book>Ask us about your coverage <i>→</i></a>
+    </div>
+    <aside class="medi__card" data-reveal data-from="right">
+      <h3>Let’s make it clearer.</h3>
+      <h4>MediSave</h4>
+      <p>May be used for eligible, medically necessary eye procedures, subject to MOH criteria.</p>
+      <h4>Insurance panels include</h4>
+      <ul class="pills">
+        <li>AIA</li><li>Great Eastern</li><li>Prudential</li><li>Singlife</li>
+      </ul>
+      <p class="small">Coverage and claim limits depend on your policy and insurer approval. Please check with our team.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ============ 08 CLOSING ============ -->
+<section class="closing" id="contact">
+  <div class="closing__glow"></div>
+  <div class="wrap closing__grid">
+    <div>
+      <p class="eyebrow eyebrow--amber-light" data-reveal>Here when you need us</p>
+      <h2 class="h2 h2--light" data-split>Let’s take the next step, together.</h2>
+      <p class="lede lede--light" data-reveal>A conversation is a good place to start. Tell us what’s worrying you, and we’ll help you find your way forward.</p>
+    </div>
+    <div class="closing__cta" data-reveal data-from="right">
+      <button class="btn btn--amber btn--lg btn--block" data-book data-magnetic>Book an appointment</button>
+      <span class="closing__rule"></span>
+      <p class="closing__label">Prefer to speak with us?</p>
+      <a class="closing__phone" href="tel:+6563203788">+65 6320 3788</a>
+      <a class="closing__wa" href="https://wa.me/6588183788" target="_blank" rel="noopener">WhatsApp +65 8818 3788</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ 09 FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__grid" data-stagger>
+      <div>
+        <img src="assets/logo.webp" alt="Ascend Eye Clinic" width="230" height="82" class="footer__logo">
+        <p class="footer__tag">Personalised eye care.<br>For the life you want to see.</p>
+      </div>
+      <div>
+        <h4>Visit us</h4>
+        <p>1 Farrer Park Station Road<br>#08-15 Farrer Park Medical Centre<br>Singapore 217562</p>
+        <p><a href="tel:+6563203788">+65 6320 3788</a><br><a href="mailto:contact@ascendeyeclinic.sg">contact@ascendeyeclinic.sg</a></p>
+        <a class="link link--amber" href="https://maps.google.com/?q=Farrer+Park+Medical+Centre" target="_blank" rel="noopener">Get directions <i>→</i></a>
+      </div>
+      <div>
+        <h4>Opening hours</h4>
+        <dl class="hours">
+          <dt>Monday–Friday</dt><dd>8.30am–5.30pm</dd>
+          <dt>Saturday</dt><dd>8.30am–1.00pm</dd>
+          <dt>Sunday &amp; public holidays</dt><dd>Closed</dd>
+        </dl>
+        <p class="footer__links"><a href="#doctor">Our doctor</a> · <a href="#treatments">Treatments</a><br><a href="#insurance">Patient information</a> · <a href="#contact">Contact</a></p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Ascend Eye Clinic. All rights reserved.</span>
+      <a href="#">Privacy policy</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ============ BOOKING MODAL ============ -->
+<div class="modal" data-modal aria-hidden="true">
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button class="modal__x" aria-label="Close" data-modal-close>×</button>
+    <form class="modal__form" data-form>
+      <p class="eyebrow">Book an appointment</p>
+      <h3 id="modal-title" class="h3">We’ll be in touch within one working day.</h3>
+      <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+      <label>Phone or WhatsApp<input type="tel" name="phone" required autocomplete="tel"></label>
+      <label>What would you like help with?
+        <select name="concern">
+          <option>General eye check</option>
+          <option>Cloudy or blurred vision</option>
+          <option>Less reliance on glasses</option>
+          <option>Dry, gritty or tired eyes</option>
+          <option>Glaucoma or retina care</option>
+          <option>Child’s myopia</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label>Preferred time
+        <div class="chips" data-chips>
+          <button type="button" class="chip is-on">Morning</button>
+          <button type="button" class="chip">Afternoon</button>
+          <button type="button" class="chip">Saturday</button>
+        </div>
+      </label>
+      <button type="submit" class="btn btn--navy btn--lg btn--block">Request appointment</button>
+      <p class="small">Or call <a href="tel:+6563203788">+65 6320 3788</a>. No payment is taken online.</p>
+    </form>
+    <div class="modal__done" hidden>
+      <div class="check"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27l8 8 14-16"/></svg></div>
+      <h3 class="h3">Thank you.</h3>
+      <p>We’ve received your request and will call you to confirm a time.</p>
+      <button class="btn btn--navy" data-modal-close>Close</button>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.18/dist/lenis.min.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
