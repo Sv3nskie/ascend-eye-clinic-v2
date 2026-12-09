@@ -146,6 +146,9 @@
     });
   }
 
+  // photo variant for review: ?doc=b
+  if (/[?&]doc=b/.test(location.search)) { const im = document.querySelector('.doctor__bg img'); im.src = im.dataset.altSrc; }
+
   /* ---------- doctor: credentials tabs ---------- */
   const cred = document.querySelector('[data-cred]'), moreBtn = cred.querySelector('[data-more-toggle]');
   moreBtn.addEventListener('click', () => {
